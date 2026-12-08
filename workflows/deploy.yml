@@ -1,0 +1,22 @@
+name: CI/CD Check and Deploy
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  validate-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate JSON syntax
+        run: python3 -m json.tool data.json > /dev/null
+
+      - name: Check required project files
+        run: |
+          test -f index.html
+          test -f app.js
+          test -f data.json
+          echo "All core files verified successfully."
