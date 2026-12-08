@@ -1,0 +1,48 @@
+{
+  "rooms": [
+    {
+      "id": "standard",
+      "name": "Стандарт «Лісовий затишок»",
+      "pricePerNight": 1400,
+      "maxGuests": 2,
+      "area": 24,
+      "description": "Світлий двомісний номер з панорамним видом на сосновий ліс, ортопедичним матрацом та робочою зоною.",
+      "features": ["Wi-Fi 100 Мбіт/с", "Ортопедичне ліжко", "Власна ванна кімната", "Чайна станція"],
+      "image": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "lux",
+      "name": "Люкс «Панорама Карпат»",
+      "pricePerNight": 2600,
+      "maxGuests": 4,
+      "area": 42,
+      "description": "Просторі двокімнатні апартаменти з приватною терасою, каміном та видовою ванною.",
+      "features": ["Панорамна тераса", "Дров'яний камін", "Кухонний куточок", "Халати та капці"],
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "cottage",
+      "name": "Сімейний котедж «Смерека»",
+      "pricePerNight": 4200,
+      "maxGuests": 6,
+      "area": 75,
+      "description": "Окремий двоповерховий дерев'яний будинок із власною мангальною зоною, терасою та виходом до річки.",
+      "features": ["2 окремі спальні", "Повноцінна кухня", "Власна зона BBQ", "Паркомісце біля будинку"],
+      "image": "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Ранкова кава на терасі",
+      "url": "https://images.unsplash.com/photo-1542718610-a1d656d1884c?auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      "title": "СПА-зона з підігрівом під відкритим небом",
+      "url": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      "title": "Затишний інтер'єр з натурального дерева",
+      "url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1000&q=80"
+    }
+  ]
+}
